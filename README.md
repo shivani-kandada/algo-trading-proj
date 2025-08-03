@@ -70,3 +70,9 @@ Once the setup is complete, run the main script from the terminal:
 python main.py
 ```
 The script will then perform the analysis, print the results to the console, log data to Google Sheets, and send alerts to your Telegram account.
+
+## Explanation
+
+https://www.loom.com/share/b1d2ea956aa44fce9a4d769d12018cd7
+
+https://www.loom.com/share/9f9f265890f741b593c9d3e1833465b8
